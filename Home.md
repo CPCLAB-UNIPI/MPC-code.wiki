@@ -14,5 +14,16 @@ The code has been implemented in **[Python](https://www.python.org/) 2.7**, usin
 
 For each case to simulate, the user has to fill in a single Python script with all the required information such as matrices or functions describing the state dynamics and cost terms, MPC horizon, simulation horizon, time step, etc. Several boolean variables are provided to help the user with the problem definition, e.g. state-feedback, nominal case, continuous cost function. Finally, there is also the possibility to specify which offset-free disturbance model applies by simply changing a name tag.
 
+
+It is developed by Marco Vaccari at the Department of Civil and Industrial Engineering of University of Pisa under supervision of [Prof. Gabriele Pannocchia](http://www1.diccism.unipi.it/Pannocchia_Gabriele/Web/Welcome.html).
 MPC Code is distributed under the [LGPL](https://www.gnu.org/licenses/lgpl.html) license, meaning the code can be used royalty-free even in commercial applications.
 
+# Installation Instructions
+To use MPC Code, you will need a recent versions of
+
+* Python 2.7 
+* Numpy
+* Scipy
+* Matplotlib
+* CasADi (Version >=3.0)
+You can download the .zip file from here
