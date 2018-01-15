@@ -26,4 +26,4 @@ To use MPC Code, you will need a recent versions of
 * Scipy
 * Matplotlib
 * CasADi (Version >=3.0)
-You can download the .zip file from here
+You can download the .zip file from [here](https://github.com/mvaccariunipi/MPC-code/blob/master/MPC_code.zip).
