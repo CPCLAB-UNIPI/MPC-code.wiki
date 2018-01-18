@@ -31,12 +31,8 @@ The program is written for Python 2.71 and CasADi 3.1 (both are supported on Win
 Installing CasADi will give you already Python 2.7, and all the other required packages. 
 In the case where Scypy and Numpy are not included in your Python 2.7 installation package, you can download it [here](https://www.scipy.org/scipylib/download.html).
 
-
-You can download the `MPC_code.zip` archive from . and follow the instruction in the `User_Guide.pdf`.
-
-
-
-The MPC_code is distributed as packed file MPC_code.zip (download it from [here](https://github.com/mvaccariunipi/MPC-code/blob/master/MPC_code.zip) that contains the following items:
+The MPC_code is distributed as packed file MPC_code.zip (download it from [here](https://github.com/mvaccariunipi/MPC-code/blob/master/MPC_code.zip)) that contains the following items:
+* `User_Guide.pdf`: documentation for MPC_code usage. It provides a full list of examples and options to a complte usage of the code
 * `MPC_code.py`: main file that has to be run
 * `Targ_calc.py`: it contains the steady-state target optimization module
 * `Control_calc.py`: it contains the dynamic optimization module
@@ -64,3 +60,9 @@ When, instead, you want to create a file (new, or starting from one of the given
 `ex_name = __import__(’your_relative_path/Ex_1’)`
 
 The ‘`your_relative_path`’ string identifies the relative path where the `Ex_1.py` can be found in your disc respect to `MPC_code.py`. If the file `Ex_1.py` is in the same folder of `MPC_code.py` there is no need to add any path before its name.
+
+
+# Citing MPC Code
+Since MPC Code uses CasADi, you should cite CasADi as described [here](https://github.com/casadi/casadi/wiki/Publications). In addition, You can cite MPC Code as
+
+M. Vaccari, G. Pannocchia, A multipurpose, easy-to-use Model Predictive Control design and simulation code, in: Proceedings of the 4th European Conference on Computational Optimization EUCCO, Leuven, Belgium, 2016. https://github.com/mvaccariunipi/MPC-code
