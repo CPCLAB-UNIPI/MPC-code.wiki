@@ -10,7 +10,7 @@ model for nominal simulation cases.
 and nonlinear observers are made available.
 * In all cases the user can activate the “offset-free” design option, to implement a linear or non-linear disturbance model, and an associated augmented observer.
 
-The code has been implemented in **[Python](https://www.python.org/) 2.7**, using **[CasADi](https://github.com/casadi/casadi/wiki) 3.1**, and its architecture is rather simple: the basic idea is to have a main file containing all the MPC core functions. Everything else, such as model or cost functions, steady-state and dynamic optimization problems, state estimation, is made in separate Python scritpts. In this way the architecture is somehow modular and easier to develop and to further customize.
+The code has been implemented in **[Python](https://www.python.org/)**, using **[CasADi](https://github.com/casadi/casadi/wiki) 3.4**, and its architecture is rather simple: the basic idea is to have a main file containing all the MPC core functions. Everything else, such as model or cost functions, steady-state and dynamic optimization problems, state estimation, is made in separate Python scripts. In this way the architecture is somehow modular and easier to develop and to further customize.
 
 For each case to simulate, the user has to fill in a single Python script with all the required information such as matrices or functions describing the state dynamics and cost terms, MPC horizon, simulation horizon, time step, etc. Several boolean variables are provided to help the user with the problem definition, e.g. state-feedback, nominal case, continuous cost function. Finally, there is also the possibility to specify which offset-free disturbance model applies by simply changing a name tag.
 
@@ -21,15 +21,15 @@ MPC Code is distributed under the [LGPL](https://www.gnu.org/licenses/lgpl.html)
 # Installation Instructions
 To use MPC Code, you will need a recent versions of
 
-* Python 2.7 (Download it [here](https://www.python.org/downloads/))
+* Python 2.7 or 3.6 (Download it [here](https://www.python.org/downloads/))
 * Numpy
 * Scipy
 * Matplotlib
 * CasADi (Version >=3.0. Download it [here](https://github.com/casadi/casadi/wiki/InstallationInstructions))
 
-The program is written for Python 2.71 and CasADi 3.1 (both are supported on Windows \ Linux \ Mac). 
-Installing CasADi will give you already Python 2.7, and all the other required packages. 
-In the case where Scypy and Numpy are not included in your Python 2.7 installation package, you can download it [here](https://www.scipy.org/scipylib/download.html).
+The program is written for Python 2.7, compatible with Python 3.6, and CasADi 3.1 (both are supported on Windows \ Linux \ Mac). 
+Installing CasADi will give you already Python 2.7 or 3.6 (depending on the chosen version), and all the other required packages. 
+In the case where Scypy and Numpy are not included in your Python installation package, you can download it [here](https://www.scipy.org/scipylib/download.html).
 
 The MPC_code is distributed as packed file MPC_code.zip (download it from [here](https://github.com/mvaccariunipi/MPC-code/blob/master/MPC_code.zip)) that contains the following items:
 * `User_Guide.pdf`: documentation for MPC_code usage. It provides a full list of examples and options to a complte usage of the code
