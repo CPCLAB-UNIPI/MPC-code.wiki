@@ -71,10 +71,8 @@ M. Vaccari, G. Pannocchia, A multipurpose, easy-to-use Model Predictive Control 
 # Bugs and Questions
 For any question, comment, or bug reports please feel free to contact: 
 
-Marco Vaccari
-
+Marco Vaccari: 
 marco.vaccari@ing.unipi.it
 
-University of Pisa
-
+University of Pisa, 
 Department of Chemical Engineering
