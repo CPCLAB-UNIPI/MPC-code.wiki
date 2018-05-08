@@ -69,9 +69,10 @@ M. Vaccari, G. Pannocchia, A multipurpose, easy-to-use Model Predictive Control 
 
 
 # Bugs and Questions
-For any question, comment, or bug reports please feel free to contact: 
+For any question, comment, or bug report please refer to the issue tracker on GitHub. 
+Further communication can be held with: 
 
-Marco Vaccari: 
+Marco Vaccari
 marco.vaccari@ing.unipi.it
 
 University of Pisa, 
