@@ -66,3 +66,12 @@ The ‘`your_relative_path`’ string identifies the relative path where the `Ex
 Since MPC Code uses CasADi, you should cite CasADi as described [here](https://github.com/casadi/casadi/wiki/Publications). In addition, You can cite MPC Code as
 
 M. Vaccari, G. Pannocchia, A multipurpose, easy-to-use Model Predictive Control design and simulation code, in: Proceedings of the 4th European Conference on Computational Optimization EUCCO, Leuven, Belgium, 2016. https://github.com/mvaccariunipi/MPC-code
+
+
+# Bugs and Questions
+For any question, comment, or bug reports please feel free to contact: 
+
+Marco Vaccari
+marco.vaccari@ing.unipi.it
+University of Pisa
+Department of Chemical Engineering
