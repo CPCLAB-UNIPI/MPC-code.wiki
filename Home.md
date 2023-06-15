@@ -28,7 +28,7 @@ To use MPC Code, you will need a recent versions of
 * CasADi (Version >=3.0. Download it [here](https://github.com/casadi/casadi/wiki/InstallationInstructions))
 * Future (See installation instruction [here](http://python-future.org/quickstart.html#installation))
 
-The program is written for Python 2.7, compatible with Python 3.6, and CasADi 3.1 (both are supported on Windows \ Linux \ Mac). 
+The program has been originally written for Python 2.7 and then updated with Python > = 3.6, and CasADi 3.1 (both are supported on Windows \ Linux \ Mac). 
 Installing CasADi will give you already Python 2.7 or 3.6 (depending on the chosen version), and all the other required packages. 
 In the case where Scypy and Numpy are not included in your Python installation package, you can download it [here](https://www.scipy.org/scipylib/download.html).
 
