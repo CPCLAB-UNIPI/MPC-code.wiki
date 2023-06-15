@@ -21,7 +21,7 @@ MPC Code is distributed under the [LGPL](https://www.gnu.org/licenses/lgpl.html)
 # Installation Instructions
 To use MPC Code, you will need a recent versions of
 
-* Python 2.7 or 3.6 (Download it [here](https://www.python.org/downloads/))
+* Python 2.7 or >= 3.6 (Download it [here](https://www.python.org/downloads/))
 * Numpy
 * Scipy
 * Matplotlib
